@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ලස්සන සිංහල ආදර ලිපි සහ Status Generate කරගන්න. Free Sinhala Love Letter & Status Generator">
+<meta name="keywords" content="sinhala love letter, sinhala status, ආදර ලිපි, සිංහල status">
+<title>💌 සිංහල ආදර ලිපි Generator | Sinhala Love Letter</title>
+
+<!-- Monetag Direct Link Ad Script -->
+<script type='text/javascript' src='//pl26490003.profitableratecpm.com/26/18/d0/2618d0bd84c92ca8ff24d9e23eb3ec2f.js'></script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@300;400;600;700&family=Noto+Sans+Sinhala:wght@300;400;600&display=swap');
+
+  :root {
+    --rose: #e8316a;
+    --rose-dark: #c01d54;
+    --rose-soft: #fce4ec;
+    --rose-glow: rgba(232,49,106,0.18);
+    --gold: #f4a623;
+    --dark: #1a0a14;
+    --dark2: #2d1223;
+    --dark3: #3d1a2e;
+    --text: #f5e8ef;
+    --text-muted: #c4a0b5;
+    --glass: rgba(255,255,255,0.06);
+    --glass-border: rgba(255,255,255,0.12);
+    --radius: 18px;
+    --radius-sm: 10px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Animated background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 10%, rgba(232,49,106,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 80% at 80% 90%, rgba(180,30,90,0.10) 0%, transparent 60%),
+      linear-gradient(160deg, #1a0a14 0%, #2d1223 50%, #1a0a14 100%);
+    z-index: -1;
+  }
+
+  /* Floating hearts */
+  .hearts-bg {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+
+  .heart-float {
+    position: absolute;
+    font-size: 1.2rem;
+    opacity: 0.08;
+    animation: floatUp linear infinite;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(110vh) scale(0.8) rotate(-20deg); opacity: 0; }
+    10% { opacity: 0.08; }
+    90% { opacity: 0.08; }
+    100% { transform: translateY(-10vh) scale(1.2) rotate(20deg); opacity: 0; }
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .header-badge {
+    display: inline-block;
+    background: var(--rose-glow);
+    border: 1px solid rgba(232,49,106,0.35);
+    color: var(--rose);
+    font-size: 0.75rem;
+    padding: 4px 14px;
+    border-radius: 30px;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+  }
+
+  header h1 {
+    font-family: 'Noto Serif Sinhala', serif;
+    font-size: clamp(1.8rem, 6vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.25;
+    background: linear-gradient(135deg, #f9d4e3 20%, var(--rose) 60%, var(--gold) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  /* Ad banner */
+  .ad-banner {
+    margin: 18px auto;
+    max-width: 600px;
+    padding: 0 16px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .ad-label {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+
+  .ad-slot {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* Main container */
+  .container {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 16px 100px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Tab navigation */
+  .tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 22px;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    padding: 5px;
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+  }
+
+  .tab-btn {
+    flex: 1;
+    padding: 10px 8px;
+    border: none;
+    border-radius: 40px;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(232,49,106,0.4);
+  }
+
+  /* Cards */
+  .card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 22px;
+    margin-bottom: 18px;
+    backdrop-filter: blur(12px);
+  }
+
+  .card-title {
+    font-family: 'Noto Serif Sinhala', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--rose);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* Form fields */
+  .field-group {
+    margin-bottom: 14px;
+  }
+
+  label {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: 0.9rem;
+    padding: 11px 14px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    -webkit-appearance: none;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px var(--rose-glow);
+  }
+
+  select option {
+    background: var(--dark2);
+    color: var(--text);
+  }
+
+  textarea {
+    min-height: 90px;
+    resize: vertical;
+    line-height: 1.6;
+  }
+
+  /* Two column grid on wider screens */
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  @media (max-width: 400px) {
+    .field-row { grid-template-columns: 1fr; }
+  }
+
+  /* Tone chips */
+  .tone-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tone-chip {
+    padding: 6px 14px;
+    border: 1px solid var(--glass-border);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    cursor: pointer;
+    transition: all 0.25s;
+  }
+
+  .tone-chip.selected {
+    border-color: var(--rose);
+    background: var(--rose-glow);
+    color: #f9d4e3;
+  }
+
+  /* Generate button */
+  .generate-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--rose) 0%, var(--rose-dark) 100%);
+    border: none;
+    border-radius: var(--radius);
+    color: #fff;
+    font-family: 'Noto Serif Sinhala', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 24px rgba(232,49,106,0.35);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .generate-btn::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    transition: left 0.5s;
+  }
+
+  .generate-btn:hover::before { left: 100%; }
+  .generate-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(232,49,106,0.45); }
+  .generate-btn:active { transform: translateY(0); }
+
+  .generate-btn.loading {
+    pointer-events: none;
+    opacity: 0.8;
+  }
+
+  /* Loading spinner */
+  .spinner {
+    display: none;
+    width: 20px; height: 20px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    margin: 0 auto;
+  }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Output section */
+  .output-section {
+    display: none;
+  }
+
+  .output-section.visible {
+    display: block;
+    animation: fadeSlideUp 0.5s ease;
+  }
+
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .output-card {
+    background: linear-gradient(135deg, rgba(45,18,35,0.9) 0%, rgba(30,10,22,0.95) 100%);
+    border: 1px solid rgba(232,49,106,0.3);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .output-card::before {
+    content: '💌';
+    position: absolute;
+    font-size: 5rem;
+    opacity: 0.04;
+    right: -10px;
+    top: -10px;
+    line-height: 1;
+  }
+
+  .output-text {
+    font-family: 'Noto Serif Sinhala', serif;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: #f0d8e5;
+    white-space: pre-wrap;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Action buttons */
+  .action-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .action-btn {
+    flex: 1;
+    padding: 11px 10px;
+    border-radius: var(--radius-sm);
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .btn-copy {
+    background: linear-gradient(135deg, #2d7a4f, #1e5a39);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(45,122,79,0.3);
+  }
+
+  .btn-copy:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(45,122,79,0.4); }
+
+  .btn-share {
+    background: linear-gradient(135deg, #1877f2, #0d5dbf);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(24,119,242,0.3);
+  }
+
+  .btn-share:hover { transform: translateY(-1px); }
+
+  .btn-whatsapp {
+    background: linear-gradient(135deg, #25d366, #128c3e);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.3);
+  }
+
+  .btn-whatsapp:hover { transform: translateY(-1px); }
+
+  .btn-regen {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    color: var(--text-muted);
+  }
+
+  .btn-regen:hover { border-color: var(--rose); color: var(--rose); }
+
+  /* Saved letters section */
+  .saved-section {
+    display: none;
+  }
+
+  .saved-section.active {
+    display: block;
+  }
+
+  .saved-item {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    padding: 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.25s;
+  }
+
+  .saved-item:hover { border-color: var(--rose); }
+
+  .saved-item-meta {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .saved-item-preview {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-height: 1.5;
+  }
+
+  .del-btn {
+    background: none;
+    border: none;
+    color: #e05050;
+    cursor: pointer;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background 0.2s;
+  }
+
+  .del-btn:hover { background: rgba(224,80,80,0.15); }
+
+  /* Toast notification */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: #1e5a39;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1);
+    z-index: 1000;
+    white-space: nowrap;
+  }
+
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* Bottom ad */
+  .bottom-ad {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(26,10,20,0.95);
+    border-top: 1px solid var(--glass-border);
+    padding: 8px 16px;
+    text-align: center;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+  }
+
+  .bottom-ad .ad-label { margin-bottom: 4px; }
+
+  /* Responsive */
+  @media (max-width: 380px) {
+    header h1 { font-size: 1.5rem; }
+    .card { padding: 16px; }
+    .action-row { flex-wrap: wrap; }
+    .action-btn { min-width: calc(50% - 5px); }
+  }
+
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-muted);
+  }
+
+  .empty-state .icon { font-size: 3rem; margin-bottom: 12px; display: block; }
+
+  /* Divider */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--glass-border);
+    margin: 20px 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating hearts background -->
+<div class="hearts-bg" id="heartsContainer"></div>
+
+<!-- Header -->
+<header>
+  <div class="header-badge">✨ FREE · 100% සිංහල</div>
+  <h1>💌 ආදර ලිපි Generator</h1>
+  <p>ඔබේ හදවතේ හැඟීම් ලස්සන සිංහල වදන් වලින් ප්‍රකාශ කරගන්න</p>
+</header>
+
+<!-- Top Banner Ad -->
+<div class="ad-banner">
+  <div class="ad-label">Advertisement</div>
+  <div class="ad-slot" id="topAdSlot">
+    <a href="https://omg10.com/4/11073986" target="_blank" rel="noopener" 
+       style="display:flex;align-items:center;gap:10px;text-decoration:none;padding:12px 20px;width:100%;">
+      <span style="font-size:1.5rem;">💝</span>
+      <span style="color:var(--rose);font-size:0.85rem;font-weight:600;">Special Offer - Click Here!</span>
+      <span style="margin-left:auto;font-size:0.75rem;color:var(--text-muted);">Sponsored</span>
+    </a>
+  </div>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('write')" id="tab-write">✍️ ලිපිය ලියන්න</button>
+    <button class="tab-btn" onclick="switchTab('status')" id="tab-status">💬 Status</button>
+    <button class="tab-btn" onclick="switchTab('saved')" id="tab-saved">🔖 Saved</button>
+  </div>
+
+  <!-- WRITE LETTER TAB -->
+  <div id="panel-write">
+    <div class="card">
+      <div class="card-title">👤 පුද්ගලික තොරතුරු</div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label>ඔබේ නම</label>
+          <input type="text" id="senderName" placeholder="ඔබේ නම..." maxlength="30">
+        </div>
+        <div class="field-group">
+          <label>ආදරවන්තයාගේ නම</label>
+          <input type="text" id="receiverName" placeholder="ඔහු/ඇය නම..." maxlength="30">
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label>සබඳතාවය</label>
+        <select id="relationship">
+          <option value="crush">Crush 🥺</option>
+          <option value="girlfriend">Girlfriend 👧</option>
+          <option value="boyfriend">Boyfriend 👦</option>
+          <option value="wife">බිරිඳ 💍</option>
+          <option value="husband">සැමියා 💍</option>
+          <option value="longdistance">Long Distance 🌏</option>
+          <option value="proposing">Propose කරන්න 💍</option>
+          <option value="apologize">සමාව ඉල්ලීම 🙏</option>
+          <option value="missing">Miss කරනවා 😢</option>
+          <option value="anniversary">Anniversary 🎉</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label>ලිපිය දිග</label>
+        <select id="letterLength">
+          <option value="short">කෙටි (2-3 para)</option>
+          <option value="medium" selected>මධ්‍යම (3-4 para)</option>
+          <option value="long">දීර්ඝ (4-5 para)</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label>ටෝන් (ස්වරය)</label>
+        <div class="tone-chips" id="toneChips">
+          <button class="tone-chip selected" data-tone="romantic">💗 Romantic</button>
+          <button class="tone-chip" data-tone="sweet">🍯 Sweet</button>
+          <button class="tone-chip" data-tone="poetic">🌸 Poetic</button>
+          <button class="tone-chip" data-tone="emotional">😢 Emotional</button>
+          <button class="tone-chip" data-tone="funny">😄 Funny</button>
+          <button class="tone-chip" data-tone="serious">💼 Serious</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label>විශේෂ හැඟීම් / Notes (Optional)</label>
+        <textarea id="specialNotes" placeholder="ඔබේ විශේෂ හැඟීම්, කිසියම් specific event, memory... "></textarea>
+      </div>
+    </div>
+
+    <button class="generate-btn" id="generateLetterBtn" onclick="generateLetter()">
+      <span id="generateLetterBtnText">💌 ආදර ලිපිය Generate කරන්න</span>
+      <div class="spinner" id="letterSpinner"></div>
+    </button>
+
+    <!-- Output -->
+    <div class="output-section" id="letterOutput">
+      <div class="output-card" id="letterCard">
+        <div class="output-text" id="letterText"></div>
+      </div>
+      <div class="action-row">
+        <button class="action-btn btn-copy" onclick="copyText('letter')">📋 Copy</button>
+        <button class="action-btn btn-whatsapp" onclick="shareWhatsApp('letter')">📱 WhatsApp</button>
+        <button class="action-btn btn-regen" onclick="generateLetter()">🔄 නැවත</button>
+      </div>
+      <button class="action-btn btn-copy" style="width:100%;margin-bottom:20px;background:linear-gradient(135deg,#9b2060,#6d1245)" onclick="saveLetter()">🔖 Save කරන්න</button>
+      
+      <!-- Mid-content ad -->
+      <div class="ad-banner" style="padding:0;margin-bottom:18px;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-slot">
+          <a href="https://omg10.com/4/11073986" target="_blank" rel="noopener"
+             style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:14px 20px;width:100%;">
+            <span style="font-size:1.2rem;">💖</span>
+            <span style="color:var(--gold);font-size:0.85rem;font-weight:600;">Get More Love Tips - Visit Now!</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATUS TAB -->
+  <div id="panel-status" style="display:none">
+    <div class="card">
+      <div class="card-title">💬 Status Generator</div>
+
+      <div class="field-group">
+        <label>Category</label>
+        <select id="statusCategory">
+          <option value="love">❤️ ආදරය</option>
+          <option value="missing">😢 Miss කිරීම</option>
+          <option value="happy">😊 සතුට</option>
+          <option value="sad">💔 දුක</option>
+          <option value="propose">💍 Propose</option>
+          <option value="waiting">⏳ බලාසිටීම</option>
+          <option value="trust">🤝 විශ්වාසය</option>
+          <option value="forever">♾️ සදාකාලය</option>
+          <option value="night">🌙 රාත්‍රී</option>
+          <option value="morning">☀️ උදෑසන</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label>Style</label>
+        <div class="tone-chips" id="statusStyleChips">
+          <button class="tone-chip selected" data-style="poetic">🌸 Poetic</button>
+          <button class="tone-chip" data-style="short">⚡ Short</button>
+          <button class="tone-chip" data-style="emoji">😍 With Emoji</button>
+          <button class="tone-chip" data-style="deep">🌊 Deep</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label>ගණන (කී Status Generate කරන්නද?)</label>
+        <select id="statusCount">
+          <option value="3">3 Status</option>
+          <option value="5" selected>5 Status</option>
+          <option value="10">10 Status</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="generate-btn" id="generateStatusBtn" onclick="generateStatus()">
+      <span id="generateStatusBtnText">💬 Status Generate කරන්න</span>
+      <div class="spinner" id="statusSpinner"></div>
+    </button>
+
+    <div class="output-section" id="statusOutput">
+      <div id="statusList"></div>
+      
+      <!-- Mid ad for status -->
+      <div class="ad-banner" style="padding:0;margin-top:8px;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-slot">
+          <a href="https://omg10.com/4/11073986" target="_blank" rel="noopener"
+             style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:14px 20px;width:100%;">
+            <span style="font-size:1.2rem;">💝</span>
+            <span style="color:var(--rose);font-size:0.85rem;font-weight:600;">Find Your Perfect Match - Click!</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAVED TAB -->
+  <div id="panel-saved" class="saved-section">
+    <div id="savedList"></div>
+  </div>
+
+</div>
+
+<!-- Bottom Fixed Ad -->
+<div class="bottom-ad">
+  <div class="ad-label">Advertisement</div>
+  <a href="https://omg10.com/4/11073986" target="_blank" rel="noopener"
+     style="display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:4px 0;">
+    <span style="font-size:1rem;">💌</span>
+    <span style="color:var(--rose);font-size:0.8rem;font-weight:600;">Special Love Offers - Tap Here!</span>
+    <span style="background:var(--rose);color:#fff;font-size:0.65rem;padding:2px 8px;border-radius:10px;font-weight:700;">FREE</span>
+  </a>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast">✅ Copied!</div>
+
+<script>
+// ====== FLOATING HEARTS ======
+const heartsContainer = document.getElementById('heartsContainer');
+const heartEmojis = ['❤️','💕','💗','💓','💞','💝','🌹','💌'];
+for (let i = 0; i < 12; i++) {
+  const h = document.createElement('div');
+  h.className = 'heart-float';
+  h.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+  h.style.left = Math.random() * 100 + '%';
+  h.style.animationDuration = (12 + Math.random() * 16) + 's';
+  h.style.animationDelay = (Math.random() * 12) + 's';
+  h.style.fontSize = (0.8 + Math.random() * 1.2) + 'rem';
+  heartsContainer.appendChild(h);
+}
+
+// ====== AD TRIGGER ======
+const DIRECT_AD_URL = 'https://omg10.com/4/11073986';
+let lastAdTime = 0;
+function openAdAfterAction() {
+  const now = Date.now();
+  if (now - lastAdTime > 15000) {
+    lastAdTime = now;
+    window.open(DIRECT_AD_URL, '_blank');
+  }
+}
+
+// ====== TABS ======
+function switchTab(tab) {
+  ['write','status','saved'].forEach(t => {
+    document.getElementById('panel-' + t).style.display = 'none';
+    document.getElementById('tab-' + t).classList.remove('active');
+  });
+  if (tab === 'saved') {
+    document.getElementById('panel-saved').style.display = 'block';
+    document.getElementById('panel-saved').classList.add('active');
+    loadSaved();
+  } else {
+    document.getElementById('panel-' + tab).style.display = 'block';
+  }
+  document.getElementById('tab-' + tab).classList.add('active');
+}
+
+// ====== TONE CHIPS ======
+document.querySelectorAll('#toneChips .tone-chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('#toneChips .tone-chip').forEach(c => c.classList.remove('selected'));
+    chip.classList.add('selected');
+  });
+});
+
+document.querySelectorAll('#statusStyleChips .tone-chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('#statusStyleChips .tone-chip').forEach(c => c.classList.remove('selected'));
+    chip.classList.add('selected');
+  });
+});
+
+// ====== GENERATE LETTER ======
+async function generateLetter() {
+  const sender = document.getElementById('senderName').value.trim() || 'ඔබේ';
+  const receiver = document.getElementById('receiverName').value.trim() || 'ආදරේ';
+  const rel = document.getElementById('relationship').value;
+  const length = document.getElementById('letterLength').value;
+  const tone = document.querySelector('#toneChips .tone-chip.selected')?.dataset.tone || 'romantic';
+  const notes = document.getElementById('specialNotes').value.trim();
+
+  const relMap = {
+    crush: 'Crush', girlfriend: 'Girlfriend', boyfriend: 'Boyfriend',
+    wife: 'බිරිඳ', husband: 'සැමියා', longdistance: 'Long Distance partner',
+    proposing: 'Propose කරන්නට', apologize: 'සමාව ඉල්ලීමට', missing: 'Miss කරන',
+    anniversary: 'Anniversary celebrate කරන'
+  };
+
+  const lenMap = { short: '2 paragraphs', medium: '3 paragraphs', long: '4-5 paragraphs' };
+
+  const btn = document.getElementById('generateLetterBtn');
+  const btnText = document.getElementById('generateLetterBtnText');
+  const spinner = document.getElementById('letterSpinner');
+  
+  btn.classList.add('loading');
+  btnText.style.display = 'none';
+  spinner.style.display = 'block';
+
+  const prompt = `Write a beautiful Sinhala love letter with the following details:
+- From: ${sender}
+- To: ${receiver}  
+- Relationship/Purpose: ${relMap[rel] || rel}
+- Tone: ${tone}
+- Length: ${lenMap[length]}
+- Special notes: ${notes || 'none'}
+
+IMPORTANT RULES:
+1. Write ENTIRELY in Sinhala (Unicode Sinhala script - ශ්‍රී ලාංකික සිංහල)
+2. Start with a loving greeting using the receiver's name
+3. Make it heartfelt, genuine and beautiful
+4. End with a loving signature from ${sender}
+5. Use poetic Sinhala expressions, NOT English
+6. Format with paragraph breaks
+7. NO English words except names
+
+Write the letter now:`;
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'anthropic-dangerous-direct-browser-access': 'true'
+      },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        messages: [{ role: 'user', content: prompt }]
+      })
+    });
+    const data = await res.json();
+    if (data.error) throw new Error(data.error.message);
+    const text = data.content?.map(b => b.text || '').join('') || 'Error occurred';
+    
+    document.getElementById('letterText').textContent = text;
+    document.getElementById('letterOutput').style.display = 'block';
+    document.getElementById('letterOutput').classList.add('visible');
+    document.getElementById('letterOutput').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    openAdAfterAction();
+  } catch (e) {
+    showToast('❌ Error: ' + (e.message || 'Try again.'));
+  } finally {
+    btn.classList.remove('loading');
+    btnText.style.display = 'block';
+    spinner.style.display = 'none';
+  }
+}
+
+// ====== GENERATE STATUS ======
+async function generateStatus() {
+  const category = document.getElementById('statusCategory').value;
+  const style = document.querySelector('#statusStyleChips .tone-chip.selected')?.dataset.style || 'poetic';
+  const count = document.getElementById('statusCount').value;
+
+  const catMap = {
+    love: 'ආදරය', missing: 'Miss කිරීම', happy: 'සතුටු හැඟීම', sad: 'දුක',
+    propose: 'Propose / ආදරය ප්‍රකාශ කිරීම', waiting: 'බලාසිටීම', trust: 'විශ්වාසය',
+    forever: 'සදාකාල ආදරය', night: 'රාත්‍රී ආදර', morning: 'උදෑසන ආදර'
+  };
+
+  const btn = document.getElementById('generateStatusBtn');
+  const btnText = document.getElementById('generateStatusBtnText');
+  const spinner = document.getElementById('statusSpinner');
+
+  btn.classList.add('loading');
+  btnText.style.display = 'none';
+  spinner.style.display = 'block';
+
+  const prompt = `Generate exactly ${count} unique Sinhala WhatsApp/Facebook status messages about: ${catMap[category] || category}
+
+Style: ${style === 'short' ? 'Very short 1-2 lines' : style === 'emoji' ? 'With beautiful emojis' : style === 'deep' ? 'Deep and meaningful' : 'Poetic and beautiful'}
+
+RULES:
+1. ALL status messages must be in Sinhala Unicode script only
+2. Each status on a new line, numbered 1. 2. 3. etc
+3. Make them shareable and relatable
+4. Beautiful, touching Sinhala words
+5. No English except emojis
+
+Generate now:`;
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'anthropic-dangerous-direct-browser-access': 'true'
+      },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        messages: [{ role: 'user', content: prompt }]
+      })
+    });
+    const data = await res.json();
+    if (data.error) throw new Error(data.error.message);
+    const text = data.content?.map(b => b.text || '').join('') || '';
+    
+    const lines = text.split('\n').filter(l => l.trim());
+    const statusList = document.getElementById('statusList');
+    statusList.innerHTML = '';
+    
+    lines.forEach((line, i) => {
+      if (!line.trim()) return;
+      const card = document.createElement('div');
+      card.className = 'output-card';
+      card.style.marginBottom = '12px';
+      card.innerHTML = `
+        <div class="output-text">${line.replace(/^\d+\.\s*/, '')}</div>
+        <div style="display:flex;gap:8px;margin-top:12px;">
+          <button class="action-btn btn-copy" style="flex:1" onclick="copyStatus(this)">📋 Copy</button>
+          <button class="action-btn btn-whatsapp" style="flex:1" onclick="whatsAppStatus(this)">📱 Share</button>
+        </div>
+      `;
+      statusList.appendChild(card);
+    });
+
+    document.getElementById('statusOutput').style.display = 'block';
+    document.getElementById('statusOutput').classList.add('visible');
+    document.getElementById('statusOutput').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    openAdAfterAction();
+  } catch(e) {
+    showToast('❌ Error: ' + (e.message || 'Try again.'));
+  } finally {
+    btn.classList.remove('loading');
+    btnText.style.display = 'block';
+    spinner.style.display = 'none';
+  }
+}
+
+function fallbackCopy(text) {
+  const el = document.createElement('textarea');
+  el.value = text;
+  el.style.position = 'fixed';
+  el.style.opacity = '0';
+  document.body.appendChild(el);
+  el.focus();
+  el.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(el);
+}
+
+function doCopy(text, successMsg) {
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => {
+      fallbackCopy(text);
+      showToast(successMsg);
+    });
+  } else {
+    fallbackCopy(text);
+    showToast(successMsg);
+  }
+  openAdAfterAction();
+}
+
+function copyStatus(btn) {
+  const text = btn.closest('.output-card').querySelector('.output-text').textContent;
+  doCopy(text, '✅ Copied!');
+}
+
+function whatsAppStatus(btn) {
+  const text = btn.closest('.output-card').querySelector('.output-text').textContent;
+  window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+}
+
+// ====== COPY / SHARE ======
+function copyText(type) {
+  const text = document.getElementById(type + 'Text').textContent;
+  doCopy(text, '✅ Copy කෙරුනා!');
+}
+
+function shareWhatsApp(type) {
+  const text = document.getElementById(type + 'Text').textContent;
+  window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+}
+
+// ====== SAVE LETTER ======
+function saveLetter() {
+  const text = document.getElementById('letterText').textContent;
+  if (!text) return;
+  const saved = JSON.parse(localStorage.getItem('siloveletters') || '[]');
+  saved.unshift({
+    id: Date.now(),
+    text,
+    date: new Date().toLocaleDateString('si-LK'),
+    receiver: document.getElementById('receiverName').value || '?'
+  });
+  if (saved.length > 20) saved.pop();
+  localStorage.setItem('siloveletters', JSON.stringify(saved));
+  showToast('🔖 Save කෙරුනා!');
+}
+
+function loadSaved() {
+  const saved = JSON.parse(localStorage.getItem('siloveletters') || '[]');
+  const container = document.getElementById('savedList');
+  if (saved.length === 0) {
+    container.innerHTML = `<div class="empty-state"><span class="icon">📭</span><p>Save කරපු ලිපි නැත.<br>ලිපියක් Generate කර Save කරන්න.</p></div>`;
+    return;
+  }
+  container.innerHTML = saved.map(item => `
+    <div class="saved-item" onclick="viewSaved(${item.id})">
+      <div class="saved-item-meta">
+        <span>💌 ${item.receiver} · ${item.date}</span>
+        <button class="del-btn" onclick="deleteSaved(event, ${item.id})">🗑️ Delete</button>
+      </div>
+      <div class="saved-item-preview">${item.text}</div>
+    </div>
+  `).join('');
+}
+
+function viewSaved(id) {
+  const saved = JSON.parse(localStorage.getItem('siloveletters') || '[]');
+  const item = saved.find(s => s.id === id);
+  if (!item) return;
+  switchTab('write');
+  document.getElementById('letterText').textContent = item.text;
+  document.getElementById('letterOutput').style.display = 'block';
+  document.getElementById('letterOutput').classList.add('visible');
+  setTimeout(() => document.getElementById('letterOutput').scrollIntoView({ behavior: 'smooth' }), 100);
+}
+
+function deleteSaved(e, id) {
+  e.stopPropagation();
+  let saved = JSON.parse(localStorage.getItem('siloveletters') || '[]');
+  saved = saved.filter(s => s.id !== id);
+  localStorage.setItem('siloveletters', JSON.stringify(saved));
+  loadSaved();
+  showToast('🗑️ Delete කෙරුනා');
+}
+
+// ====== TOAST ======
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2500);
+}
+
+// ====== AD CLICK TRACKING ======
+// Track clicks on ads to maximize revenue
+document.querySelectorAll('a[href*="omg10.com"]').forEach(link => {
+  link.addEventListener('click', () => {
+    // Could add analytics here
+  });
+});
+</script>
+
+</body>
+</html>
